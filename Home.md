@@ -1,1 +1,1 @@
-Welcome to the FrOSt wiki!
+FrOSt est un OS développé pour le jeu 0x10c de Notch. C'est un projet libre, dont le seul but est de s'amuser. Vous trouverez dans ce wiki toute la documentation nécessaire pour développer un logiciel pour cet OS. La partie code contient le code source du projet, sa licence et notre point de vue sur celle-ci.
