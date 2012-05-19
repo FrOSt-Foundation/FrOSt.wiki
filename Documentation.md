@@ -19,3 +19,14 @@ Cherche dans le mot [A] la première occurrence des caractères mis dans la pile
 
 ### strstr
 Cherche si le mot [B] est présent dans le mot [A]. Retourne un pointeur vers le second mot dans [A], 0 s'il n'est pas présent.
+
+## Traitement des opérations complexes
+
+### puissance
+Prend les valeurs de A et B et renvoie C=A^B
+
+### reverseab
+Echange les valeurs de A et B
+
+### pgcd
+Renvoie Z=pgcd(A,B)
