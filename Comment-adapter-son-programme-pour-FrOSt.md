@@ -1,4 +1,4 @@
-Pour permettre à une application d'être chargée n'importe où dans la ram, nous avons dû instaurer des conventions de codage. Celles-ci sont susceptibles de changer au fur et à mesure de l'avancement du projet. 
+* Pour permettre à une application d'être chargée n'importe où dans la ram, nous avons dû instaurer des conventions de codage. Celles-ci sont susceptibles de changer au fur et à mesure de l'avancement du projet. 
 
 ## Restrictions
 * set reg,label : ne fonctionne pas
@@ -39,17 +39,17 @@ dat 0xE2D0,0xE2ND,0xE2ND
 ;le programme est complet à partir de ce mot (pour la recopie).`
 
 ## Interruptions
-msg 0x0000 malloc B blocs return in Z
-msg 0x0001 free the b bloc
-msg 0x0002 efface memoire
-msg 0x1000 printf B-> string I-> line J-> colonne
-msg 0x1001 printc carac dans C, ligne dans I, colone dans J
-msg 0x2000 changer de couleur, couleur dans B
-msg 0x2001 scroll ecran d'une ligne
-msg 0x2002 efface ligne I
-msg 0x2003 recuperer la couleur actuelle dans B
-msg 0x2004 clear ecran
-msg 0x3000 launch a program
-msg 0x4000 ask for the keyboard (blocked) return caracter in C
-msg 0x4001 ask for the keyboard (non blocked) return caracter in C
-msg 0x5000 stop the execution of a program, return msg in B
+* msg 0x0000 malloc B blocs return in Z
+* msg 0x0001 free the b bloc
+* msg 0x0002 efface memoire
+* msg 0x1000 printf B-> string I-> line J-> colonne
+* msg 0x1001 printc carac dans C, ligne dans I, colone dans J
+* msg 0x2000 changer de couleur, couleur dans B
+* msg 0x2001 scroll ecran d'une ligne
+* msg 0x2002 efface ligne I
+* msg 0x2003 recuperer la couleur actuelle dans B
+* msg 0x2004 clear ecran
+* msg 0x3000 launch a program
+* msg 0x4000 ask for the keyboard (blocked) return caracter in C
+* msg 0x4001 ask for the keyboard (non blocked) return caracter in C
+* msg 0x5000 stop the execution of a program, return msg in B
