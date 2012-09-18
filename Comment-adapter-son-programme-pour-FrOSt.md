@@ -39,15 +39,17 @@ dat 0xE2D0,0xE2ND,0xE2ND
 ;le programme est complet à partir de ce mot (pour la recopie).`
 
 ## Interruptions
-* msg 0x0 : clear the screen
-* msg 0x1 : printf (store the adress of the string in B, print at X,Y)
-* msg 0x2 : print a character stored in B at X Y
-* msg 0x3 : print the value stored in B in base C at X Y
-* msg 0x4 : set video mem (store the adress in B)
-* msg 0x5 : scroll the screen by B lines
-* msg 0x11 : store number of ticks elapsed since last call in B (the clock ticks every 0,5s for now)
-* msg 0x15 : request a key placed in B (store it in C 1/0)
-* msg 0x16 : peek at the last key pushed, stored in B
-* msg 0x17 : clear the keyboard buffer
-* msg 0x20 : malloc B blocs (return in Z, 0 if error)
-* msg 0x21 : free bloc B
+msg 0x0000 malloc B blocs return in Z
+msg 0x0001 free the b bloc
+msg 0x0002 efface memoire
+msg 0x1000 printf B-> string I-> line J-> colonne
+msg 0x1001 printc carac dans C, ligne dans I, colone dans J
+msg 0x2000 changer de couleur, couleur dans B
+msg 0x2001 scroll ecran d'une ligne
+msg 0x2002 efface ligne I
+msg 0x2003 recuperer la couleur actuelle dans B
+msg 0x2004 clear ecran
+msg 0x3000 launch a program
+msg 0x4000 ask for the keyboard (blocked) return caracter in C
+msg 0x4001 ask for the keyboard (non blocked) return caracter in C
+msg 0x5000 stop the execution of a program, return msg in B
