@@ -15,6 +15,7 @@ Toutes les fonctions gérées par l'interrupthandler sont enregistrées dans le 
 ### Interruptions vers les drivers
 * 0x1000 : Fonction printf. Affiche à l'écran la chaine de caractères dont le pointeur est spécifié en _B_, à la ligne spécifiée en _I_ et la colonne spécifiée en _J_. printf prend en compte le caractère de retour à la ligne (0x11) et le caractère de tabulation (0x1F).
 * 0x1001 : Fonction printc. Affiche à l'écran le caractère contenu en _C_, à la ligne spécifiée en _I_ et la colonne spécifiée en _J_.
+* 0x2001 : Scrolle l'écran d'une ligne.
 * 0x2002 : Efface à l'écran la ligne spécifiée en _I_.
 * 0x2003 : Récupère la couleur d'affiche à l'écran et l'enregistre en _B_.
 * 0x2004 : Efface l'écran.
