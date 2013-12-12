@@ -7,3 +7,4 @@ Voici une liste des codes d'erreur potentiellement retournés par F-FAT16 (norma
 * 0x0005 : La chaîne d'identification du disque est incorrecte (!FFAT16) : Disque non compatible. Déclenché à l'initalisation.
 * 0x0006 : Pas de fichiers (=> action impossible)
 * 0x0007 : Disque plein
+* 0x0008 : Fichier introuvable
