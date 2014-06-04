@@ -9,3 +9,4 @@ Voici une liste des codes d'erreur potentiellement retournés par F-FAT16 (norma
 * 0x0007 : Disque plein
 * 0x0008 : Fichier introuvable
 * 0x0009 : Fichier trop gros pour la lecture
+* 0x000A : La taille du fichier est plus petite que les données en entrée
