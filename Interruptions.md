@@ -12,6 +12,7 @@ All functions handled by the interrupt handler are saved in int_ptr.
 * INT_MALLOC (0x0000) : malloc for _B_ words. RAM address returned in _Z_. If Z == 0xFFFF, there has been an error (usually no more memory left).
 * INT_FREE (0x0001) : Frees the memory block in _B_
 * INT_INITMEM (0x0002) : Frees the memory.
+* INT_REALLOC (0x0003) : Moves memory block at _B_ to new a new one with _C_ words.
 
 ### Driver interrupts
 * INT_PRINTF (0x1000) : Prints the null-terminated string in _B_, at the row specified in _I_ and the column specified in _J_. Takes into account new line feeds (0x11) And tabs (0x1F).
