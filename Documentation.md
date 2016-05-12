@@ -1,3 +1,4 @@
+# Français
 Vous trouverez dans cette page une liste des différentes routines à votre disposition
 
 ## Traitement de chaines de caractères
@@ -30,3 +31,38 @@ Echange les valeurs de A et B
 
 ### pgcd
 Renvoie Z=pgcd(A,B)
+
+# English
+
+You will find on this page a list of different routines you can use in your application.
+
+## Treatment of character chains.
+All of the character chains (designated here by "word") end with a dat 0.
+### strlen
+Return in Z the number of characters in the word [A]
+
+### strcmp
+Return 0 in Z if the words [A] and [B] are different.
+
+### strcat
+Add the word [B] to the end of the word [A]
+
+### strchr
+Seek if the character B is present in the word [A]. Return [B] in Z, or 0 if the letter isn't present.
+
+### strpbrk
+Seek in the word [A] the first occurence of the characters present in the pile, with B being the number of characters. Return in Z  a pointer to the first occurence, 0 if no characters are present in the word [A]
+
+### strstr
+Seek if the word [B] is present in the word [A]. Return a pointer to the second word in [A], 0 if it's not present.
+
+## Treatment of complex operations.
+
+### power
+Take the values of A and B and returns C = A^B
+
+### reverseab
+Exchange the values of A and B
+
+### pgcd
+Return Z=pgcd(A,B)
