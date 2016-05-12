@@ -36,17 +36,12 @@ the data is declared inevitably at the end of the your program to the instant. I
 
 Exemple:
 
-;programme fini, les dat -- end of program, the data.
-
-dat 0xDA1A,0xDA1A,0xDA1A
-
-:PIMC1 dat "Bienvenue dans le Calculateur d'IMC",0x11,"Veuillez entrer votre taille en centimetres",0x11,"Exemple : 160",0
-
-:tmp_IMC dat 0
-
-dat 0xE2D0,0xE2ND,0xE2ND
-
-;le programme est complet à partir de ce mot (pour la recopie). -- the program is complete to the word.
+    ;programme fini, les dat -- end of program, the data.
+    dat 0xDA1A,0xDA1A,0xDA1A
+    :PIMC1 dat "Bienvenue dans le Calculateur d'IMC",0x11,"Veuillez entrer votre taille en centimetres",0x11,"Exemple 160",0
+    :tmp_IMC dat 0
+    dat 0xE2D0,0xE2ND,0xE2ND
+    ;le programme est complet à partir de ce mot (pour la recopie). -- the program is complete to the word.
 
 ## Interruptions
 * msg 0x0000 malloc B blocs return in Z
