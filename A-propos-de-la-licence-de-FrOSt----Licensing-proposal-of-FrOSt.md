@@ -1,4 +1,4 @@
-# français
+# Français
 ## Préambule -- Briefing
 FrOSt suit la GNU GPL car elle correspond à l’état d’esprit dans lequel nous avons participé à ce projet, apprendre en partageant et en s'amusant. Conformément aux conditions d’upload de Notch, nous n’avons aucun moyen de la faire respecter. Cependant, nous vous encourageons à la suivre, par respect pour notre travail. De plus, bien que cette demande ne fasse pas partie de la GNU GPL, nous aimerions être mis au courant à titre informatif des modifications et usages que vous faîtes de notre code. Si certaines modifications nous semblent intéressantes, nous pourrions les intégrer à la distribution officielle.
 
@@ -32,7 +32,7 @@ FrOSt follows the GNU GPL as it correlates well with the beliefs we have taken i
 * Modify the source to your wants and needs.
 * Redistribute your versions of the software.
 
-### you don't have the right to:
+### You don't have the right to:
 *Redistribute the software under your name.
 
 ### If you modify the software code or use any or all of the code for your own software:
