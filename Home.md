@@ -1,1 +1,3 @@
 FrOSt est un OS développé pour le jeu 0x10c de Notch. C'est un projet libre, dont le seul but est de s'amuser. La partie code contient le code source du projet, sa compilation binaire et sa licence. Vous trouverez dans ce wiki toute la documentation nécessaire pour développer un logiciel pour cet OS, la documentation le concernant, ainsi que notre point de vue sur la licence du projet.
+
+FrOSt is an OS developed for the game Tech Compliant. It's a project library, made only for fun. The zip contains the project source code, a binary compilation, and the licence. You will find in this wiki all of the necessary documentation for developing a program for this OS, along with our proposal and our point of view on the license of the project.
