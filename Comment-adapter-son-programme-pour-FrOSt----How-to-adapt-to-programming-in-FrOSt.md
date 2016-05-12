@@ -1,5 +1,3 @@
-# Français
-
 * Pour permettre à une application d'être chargée n'importe où dans la ram, nous avons dû instaurer des conventions de codage. Celles-ci sont susceptibles de changer au fur et à mesure de l'avancement du projet.
 
 * To allow for an application to be loaded anywhere in the ram, we have had to institute coding conventions. These are susceptible to change at any time during the advancement of the project.
@@ -36,12 +34,18 @@ Il faut les entourer de trois 0xDA1A et de trois 0xE2D0 (0xE2D0 marquant la fin 
 
 the data is declared inevitably at the end of the your program to the instant. It makes the surrounding around 3 0xDA1A and 3 0xE2D0 (0xE2D0 marks the end of the program).
 
-Exemple : 
-`;programme fini, les dat -- end of program, the data.
+Exemple:
+
+;programme fini, les dat -- end of program, the data.
+
 dat 0xDA1A,0xDA1A,0xDA1A
+
 :PIMC1 dat "Bienvenue dans le Calculateur d'IMC",0x11,"Veuillez entrer votre taille en centimetres",0x11,"Exemple : 160",0
+
 :tmp_IMC dat 0
+
 dat 0xE2D0,0xE2ND,0xE2ND
+
 ;le programme est complet à partir de ce mot (pour la recopie). -- the program is complete to the word.
 
 ## Interruptions
