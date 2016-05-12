@@ -1,3 +1,5 @@
+# Français
+
 FrOSt fournit un grand nombre de fonctions qui vont vous permettre de coder aisément. Ainsi, vous n'aurez pas besoin de vous embarasser d'un gestionnaire de périphériques ou de gérer les drivers !
 Vous avez fonc accès à un grand nombre de fonctions pour accéder aux drivers ou certaines fonctions kernel que vous pouvez consulter sur la page des (https://github.com/FrOSt-Foundation/FrOSt/wiki/Interruptions interruptions) et de la (https://github.com/FrOSt-Foundation/FrOSt/wiki/Documentation Documentation sur les librairies).
 
@@ -16,5 +18,27 @@ Toutefois, la structure du gestionnaire de programmes de FrOSt vous impose quelq
 		:maChaine DAT "Hello, world !", 0
 		:monAutreChaine DAT "Ceci est une chaine !", 0
 		:ageUtilisateur DAT 0
+		DAT 0xE2D0, 0xE2D0, 0xE2D0
+	```
+
+# English
+
+FrOSt provides a great number of functions that all allow easy coding. Also, you won't need [embrace?] a device or driver manager! you have function access to a great number of them to access drivers or certain kernel functions that you need to consult with the page (https://github.com/FrOSt-Foundation/FrOSt/wiki/Interruptions) and (https://github.com/FrOSt-Foundation/FrOSt/wiki/Documentation Library documentation).
+
+However, the structure of the device manager of FrOSt imposes these restrictions on you:
+* You must respect as much of these coding conventions as possible (https://github.com/FrOSt-Foundation/FrOSt/wiki/Conventions-de-codage)
+* In case of non-implemented functions, use the drivers functions provided by FrOSt, to avoid incompatibilities with the OS
+* Your program must contain a label corresponding to it's name. It's this label that you provide for launching the application.
+* You must launch a program in calling the function sched_addProc. This takes two parameters:
+** In A, a pointer to the chain of characters containing the name of your application.
+** In C, a boolean indicating if the program needs a display screen.
+* Your opcodes DAT must be found at the end of your program. They must start with a triple DAT 0xDA1A and end with 3 oxED0's. Example:
+	```dasm
+		;Your program
+		
+		DAT 0xDA1A, 0xDA1A, 0xDA1A:
+		:myMachine DAT "Hello, world!", 0
+		:myOtherChain DAT "This is a chain!", 0
+		:ageUser DAT 0
 		DAT 0xE2D0, 0xE2D0, 0xE2D0
 	```
