@@ -47,7 +47,6 @@ This is your status when you first connect to the server. You can:
 It is recommended to create a certificate (configuration > certificate assisistant) then register yourself (Right-click on your username). That certificate is intended to prevent identity theft.
 
 ### Developer
-Vous avez été reconnu comme faisant activement partie du projet. Ce privilège ne peut vous être accordé que par Yamakaky, l’admin du serveur. Vous avez le droit de :
 You have been recognized as an active part of the project. This privilege can't be granted by yourself, only Yamakaky, the server admin. You can:
 * Speak and Listen in the Questions room
 * Create temporary rooms in the "Temporary Rooms" room.
